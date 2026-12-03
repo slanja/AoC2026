@@ -10,6 +10,7 @@ txt = open("src/Day01.txt","r").read().splitlines()
 output = 1
 
 for i in range(3):
+    # Switch between max and min, based on puzzle part
     freq = max_instances(txt)
     output *= int(freq)
 

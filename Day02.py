@@ -12,6 +12,7 @@ curr = 'r'
 order = {char: idx for idx, char in enumerate('rvbgyo')}
 best_txt = sorted(txt, key=order.get)
 
+# Switch between txt and best_txt based on puzzle part
 for next_pos in txt:
     if curr == next_pos:
         pos += 6
